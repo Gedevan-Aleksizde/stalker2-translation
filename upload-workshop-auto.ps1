@@ -1,0 +1,1 @@
+powershell -NoProfile -ExecutionPolicy Bypass -File upload-workshop.ps1 -Login {ACCOUNT} -Vdf "D:\User\Saved Game\Stalker2-Mods\public\release\workshop\JTO.vdf" -SteamCmdPath "D:\User\Saved Game\Stalker2-Mods\public\steamcmd/steamcmd.exe"
